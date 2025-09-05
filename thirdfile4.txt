@@ -1,0 +1,2 @@
+third sub-third branch in folder3 from thirdfile4
+ modified in the file from third branch
